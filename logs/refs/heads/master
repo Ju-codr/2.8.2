@@ -1,0 +1,5 @@
+0000000000000000000000000000000000000000 1b2ee882f62843342092c88157cef4385e3f3118 Justin André <justin.andre@enensys.com> 1779803867 +0200	commit (initial): feat: ENENSYS Dashboard v2.5.2 — Vercel-ready static deployment
+1b2ee882f62843342092c88157cef4385e3f3118 3a1614fd5acbe7cb1ef10829c77658a2d75c14dc Justin André <justin.andre@enensys.com> 1779804258 +0200	commit: fix: correct Vercel static routing — serve all frontend files
+3a1614fd5acbe7cb1ef10829c77658a2d75c14dc 6ce3529919633c38032a8bcadbc223a1186b45c1 Justin André <justin.andre@enensys.com> 1779805618 +0200	commit: fix(markers): prevent Leaflet RangeError stack overflow — v2.5.3
+6ce3529919633c38032a8bcadbc223a1186b45c1 30d59b76863d768d4bb35b30b63cdbeeacb0d613 Justin André <justin.andre@enensys.com> 1779806740 +0200	commit: fix(refresh): eliminate watchdog loop — v2.5.4
+30d59b76863d768d4bb35b30b63cdbeeacb0d613 f531c39b49b60e2e7611d06598ea722db4ee2df4 Justin André <justin.andre@enensys.com> 1779875207 +0200	commit: feat(sync): v2.5.10 — Core Stabilization Mode

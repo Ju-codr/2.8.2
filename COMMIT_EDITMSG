@@ -1,0 +1,25 @@
+feat(sync): v2.5.10 — Core Stabilization Mode
+
+Patches v2.5.4 → v2.5.10 applied on top of the v2.5.2 baseline:
+
+v2.5.4  — single SYNC manager, isSaving guard, timeout/watchdog fixes,
+           surgical marker upsert/remove, replace alert() with showToast()
+v2.5.5  — BP Edit dropdown style fix, removeOutsideVisibleBounds:false,
+           disableClusteringAtZoom:7, WORLD_COUNTRY_CENTERS fallback table,
+           markersByPartnerId registry, non-destructive marker add-before-remove
+v2.5.6  — reconcileMarkers() non-destructive sync, _pendingSaveId guard to
+           suppress self-triggered realtime rebuilds after own BP save,
+           safe refresh (load to temp, only commit on success)
+v2.5.8  — lightweight loadPartnerIndex() / loadPartnerDetails() split,
+           checkPartnersChanged() single-row change detection, SyncManager
+           diagnostics, STALE_THRESHOLD raised to 5 min
+v2.5.9  — full error object logging for sync failures, isEditing +
+           isAdminActionRunning guards block auto-poll during user actions,
+           cache-bust versions bumped
+v2.5.10 — Core Stabilization Mode: disable auto-poll, visibility refresh,
+           Supabase Realtime subscription and scheduleRealtimeRefresh.
+           Manual Refresh is now the only full resync path. All BP mutations
+           (add/edit/delete) remain local-first surgical updates with no
+           full rebuild. Map never blanks on sync failure.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>
